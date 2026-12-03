@@ -1,11 +1,11 @@
 {
- "run_id": "45637050232",
+ "run_id": "47032432894",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-aneel/actions/runs/45637050232",
- "started_at": "2026-11-25T14:43:10+00:00",
- "finished_at": "2026-11-25T15:00:42+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-aneel/actions/runs/47032432894",
+ "started_at": "2026-12-03T04:04:19+00:00",
+ "finished_at": "2026-12-03T04:21:53+00:00",
  "engine": {
-  "commit": "e50fd86d014725850963a5b5a7fd6ab01a3f144c",
+  "commit": "a81590db54caa4ed7c7bb1558719d13f6f3c31f6",
   "uncommitted_changes": false,
   "python": "3.12.16",
   "duckdb": "2.0.1"
@@ -20,9 +20,9 @@
   },
   "secondary": {
    "resources": 1,
-   "bytes": 139057,
-   "seconds": 0.49,
-   "mb_per_s": 0.284
+   "bytes": 139072,
+   "seconds": 0.3,
+   "mb_per_s": 0.464
   }
  },
  "rules": [
@@ -151,8 +151,8 @@
    "status": "ok",
    "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
    "metadata_modified": "2025-06-24T18:07:38.590296",
-   "bytes": 139057,
-   "sha256": "a0a9551c2e9acc83c98f2b9bc3c167d4cbbf0490708b5425365b7da063e89db7"
+   "bytes": 139072,
+   "sha256": "1b9fff91d9545c573c779d4f45826b3c97514be8b1196333185c1bf7813bc306"
   }
  ]
 }

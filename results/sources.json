@@ -1,8 +1,8 @@
 {
- "run_id": "45637050232",
+ "run_id": "47032432894",
  "environment": "github-actions",
- "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-aneel/actions/runs/45637050232",
- "checked_at": "2026-11-25T15:00:42+00:00",
+ "run_url": "https://github.com/lsp3cesarschool/5ltep-layer2-aneel/actions/runs/47032432894",
+ "checked_at": "2026-12-03T04:21:53+00:00",
  "sources": [
   {
    "portal": "https://dadosabertos.aneel.gov.br",
@@ -17,7 +17,7 @@
     "generation-price-above-ceiling"
    ],
    "package_show": {
-    "seconds": 210.14,
+    "seconds": 210.32,
     "error": "tempo esgotado (60 s)"
    },
    "dataset": {},
@@ -38,7 +38,7 @@
     "transmission-rap-above-edital"
    ],
    "package_show": {
-    "seconds": 210.17,
+    "seconds": 210.5,
     "error": "tempo esgotado (60 s)"
    },
    "dataset": {},
@@ -61,7 +61,7 @@
     "municipality-state"
    ],
    "package_show": {
-    "seconds": 210.11,
+    "seconds": 210.64,
     "error": "tempo esgotado (60 s)"
    },
    "dataset": {},
@@ -85,7 +85,7 @@
     "plant-coordinates-outside-brazil"
    ],
    "package_show": {
-    "seconds": 210.13,
+    "seconds": 210.59,
     "error": "tempo esgotado (60 s)"
    },
    "dataset": {},
@@ -109,7 +109,7 @@
     "warning-with-fine-value"
    ],
    "package_show": {
-    "seconds": 210.15,
+    "seconds": 210.52,
     "error": "tempo esgotado (60 s)"
    },
    "dataset": {},
@@ -131,7 +131,7 @@
    ],
    "package_show": {
     "http_status": 200,
-    "seconds": 0.34
+    "seconds": 0.46
    },
    "dataset": {
     "title": "Códigos oficiais de UF e municípios segundo o TSE e o IBGE",
@@ -151,22 +151,22 @@
    },
    "download": {
     "http_status": 200,
-    "etag": "\"21f31-660dc3880f43b\"",
-    "last_modified": "Sun, 22 Nov 2026 12:00:17 GMT",
+    "etag": "\"21f40-6618218609bb5\"",
+    "last_modified": "Mon, 30 Nov 2026 17:54:02 GMT",
     "content_type": "application/zip",
     "served_by": "cdn.tse.jus.br",
-    "bytes": 139057,
-    "sha256": "a0a9551c2e9acc83c98f2b9bc3c167d4cbbf0490708b5425365b7da063e89db7",
-    "seconds": 0.49,
-    "mb_per_s": 0.286
+    "bytes": 139072,
+    "sha256": "1b9fff91d9545c573c779d4f45826b3c97514be8b1196333185c1bf7813bc306",
+    "seconds": 0.3,
+    "mb_per_s": 0.46
    },
    "files": [
     {
      "file": "municipio_tse_ibge.zip",
      "url": "https://cdn.tse.jus.br/estatistica/sead/odsele/municipio_tse_ibge/municipio_tse_ibge.zip",
      "resource_id": "c6c767d7-f341-4256-8dff-010683a9c796",
-     "bytes": 139057,
-     "sha256": "a0a9551c2e9acc83c98f2b9bc3c167d4cbbf0490708b5425365b7da063e89db7"
+     "bytes": 139072,
+     "sha256": "1b9fff91d9545c573c779d4f45826b3c97514be8b1196333185c1bf7813bc306"
     }
    ]
   }
